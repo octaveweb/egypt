@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+
+    background: linear-gradient(to bottom,  #542e14, #000000);
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap: 1vw;
+
+    grid-template-areas: 
+    "d1 d1 d2 d2 d2"
+    "d1 d1 d2 d2 d2"
+    "d1 d1 d3 d4 d5"
+    ;
+    padding: 1vw;
+    font-size: 5px;
+
+
+    div{
+        border-radius: 2em;
+        background-size: cover;
+        background-repeat: no-repeat;
+        border: 1px solid white;
+        position: relative;
+        z-index: 1;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    }
+
+    div:nth-child(1){
+        background-image: url(public/image/d1.avif);
+        grid-area: d1;
+    }
+    div:nth-child(2){
+        background-image: url(public/image/d2.avif);
+        grid-area: d2;
+        
+    }
+    div:nth-child(3){
+        background-image: url(public/image/d3.avif);
+        grid-area: d3;
+        
+    }
+    div:nth-child(4){
+        background-image: url(public/image/d4.avif);
+        grid-area: d4;
+        
+    }
+    div:nth-child(5){
+        background-image: url(public/image/d5.avif);
+             grid-area: d5;
+
+    }
+}
+.data{
+    position: absolute;
+    bottom: 1vw;
+    left: 1vw;
+    color: white;
+    font-size: 2.5vw;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 2px 2px 4px #000000;
+    z-index: 5;
+}
